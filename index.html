@@ -4,298 +4,101 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102b46">
 
-<title>Embalagem Certa | Cuiabá - MT</title>
+<title>Apresentação Institucional | Empresa</title>
 
-<meta name="description" content="Embalagem Certa - Matos Embalagens Comércio Ltda. Conheça nossa empresa, localização e informações de contato.">
+<meta name="description" content="Apresentação institucional da empresa, seus serviços de marketing, publicidade e canais oficiais de atendimento.">
 
 <style>
-:root {
-  --azul: #102b46;
-  --azul2: #194b70;
-  --laranja: #f5a623;
-  --claro: #f4f7fa;
-  --branco: #fff;
-  --texto: #253449;
-}
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  scroll-behavior: smooth;
 }
 
 body {
   font-family: Arial, sans-serif;
-  color: var(--texto);
-  background: var(--claro);
-  line-height: 1.6;
+  color: #263244;
+  background: #f4f7fb;
+  line-height: 1.7;
 }
 
 header {
-  background: var(--azul);
+  background: #102b50;
   color: white;
-  padding: 18px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-}
-
-.logo span {
-  color: var(--laranja);
-}
-
-nav {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: var(--laranja);
-}
-
-.hero {
-  min-height: 490px;
-  background:
-    linear-gradient(90deg, rgba(10,31,53,.94),
-    rgba(10,31,53,.65)),
-    url("https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1600&q=80")
-    center/cover;
-  display: flex;
-  align-items: center;
-  padding: 70px 8%;
-  color: white;
-}
-
-.hero-content {
-  max-width: 700px;
-}
-
-.hero h1 {
-  font-size: clamp(35px, 6vw, 58px);
-  line-height: 1.15;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  font-size: 19px;
-  margin-bottom: 28px;
-}
-
-.btn {
-  display: inline-block;
-  background: var(--laranja);
-  color: #172b40;
-  text-decoration: none;
-  border: none;
-  padding: 13px 22px;
-  border-radius: 7px;
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: .2s;
-  margin: 5px;
-}
-
-.btn:hover {
-  transform: translateY(-3px);
-  filter: brightness(.95);
-}
-
-.btn-blue {
-  background: var(--azul2);
-  color: white;
-}
-
-section {
-  padding: 75px 8%;
-}
-
-.section-title {
+  padding: 55px 20px;
   text-align: center;
-  margin-bottom: 40px;
 }
 
-.section-title h2 {
+header h1 {
   font-size: 32px;
-  color: var(--azul);
-}
-
-.section-title p {
-  color: #68788b;
-  margin-top: 8px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  padding: 28px;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0,0,0,.06);
-  text-align: center;
-}
-
-.card .emoji {
-  font-size: 38px;
   margin-bottom: 12px;
 }
 
-.card h3 {
-  color: var(--azul);
-  margin-bottom: 10px;
+header p {
+  color: #d8e5f5;
 }
 
-.about {
+.container {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.section {
   background: white;
+  padding: 30px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.05);
 }
 
-.about-content {
-  max-width: 950px;
-  margin: auto;
-  text-align: center;
+h2 {
+  color: #164477;
+  margin-bottom: 16px;
+  font-size: 23px;
 }
 
-.about-content p {
-  margin: 15px 0;
+ul {
+  padding-left: 22px;
+}
+
+.company-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
 }
 
 .info {
-  background: var(--azul);
-  color: white;
+  background: #f0f5fb;
+  padding: 18px;
+  border-radius: 8px;
 }
 
-.info .section-title h2,
-.info .section-title p {
-  color: white;
+.info strong {
+  display: block;
+  color: #164477;
 }
 
-.info .card {
-  color: var(--texto);
-}
-
-.info .card strong {
-  color: var(--azul);
-}
-
-.location {
-  text-align: center;
-}
-
-.address {
-  background: white;
-  padding: 30px;
-  max-width: 700px;
-  margin: auto;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0,0,0,.06);
-}
-
-iframe {
-  width: 100%;
-  height: 350px;
-  border: 0;
-  border-radius: 12px;
-  margin-top: 25px;
-}
-
-.contact {
-  background: white;
-}
-
-.contact-box {
-  max-width: 650px;
-  margin: auto;
-  background: var(--claro);
-  padding: 30px;
-  border-radius: 12px;
-}
-
-input, textarea {
-  width: 100%;
-  padding: 14px;
-  margin: 9px 0;
-  border: 1px solid #ccd5df;
-  border-radius: 7px;
-  font-size: 15px;
-  font-family: inherit;
-}
-
-textarea {
-  min-height: 120px;
-  resize: vertical;
+.contact a {
+  color: #164477;
 }
 
 footer {
-  background: #0b2035;
+  background: #102b50;
   color: white;
+  padding: 30px 20px;
   text-align: center;
-  padding: 35px 15px;
+  font-size: 14px;
 }
 
-footer a {
-  color: var(--laranja);
-  text-decoration: none;
-}
-
-.whatsapp-float {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  background: #25d366;
-  color: white;
-  padding: 15px 20px;
-  border-radius: 40px;
-  text-decoration: none;
-  font-weight: bold;
-  z-index: 200;
-  box-shadow: 0 3px 15px #0003;
-}
-
-@media(max-width:700px) {
-  header {
-    justify-content: center;
+@media(max-width:600px) {
+  header h1 {
+    font-size: 25px;
   }
 
-  nav {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  nav a {
-    font-size: 13px;
-  }
-
-  .hero {
-    min-height: 420px;
-    text-align: center;
-  }
-
-  section {
-    padding: 55px 6%;
+  .section {
+    padding: 22px;
   }
 }
 </style>
@@ -304,327 +107,177 @@ footer a {
 <body>
 
 <header>
-  <div class="logo">EMBALAGEM <span>CERTA</span></div>
-
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#sobre">Empresa</a>
-    <a href="#produtos">Produtos</a>
-    <a href="#informacoes">Informações</a>
-    <a href="#localizacao">Localização</a>
-    <a href="#contato">Contato</a>
-  </nav>
+  <h1>Nossa Empresa</h1>
+  <p>Marketing, Publicidade e Comunicação Digital</p>
 </header>
 
-<!-- INÍCIO -->
-<main>
-<section class="hero" id="inicio">
-  <div class="hero-content">
-    <h1>Bem-vindo à Embalagem Certa!</h1>
+<main class="container">
 
-    <p>
-      Conheça nossa empresa, nossas informações
-      e nossos canais de atendimento em Cuiabá - MT.
-    </p>
+<section class="section">
+  <h2>Sobre nossa empresa</h2>
 
-    <a href="#sobre" class="btn">Conheça a empresa</a>
+  <p>
+    Somos uma empresa brasileira registrada no
+    Cadastro Nacional da Pessoa Jurídica, atuante
+    no segmento de marketing e publicidade.
+  </p>
 
-    <a
-      href="https://www.google.com/maps/search/?api=1&query=Avenida+Brasil+10+CPA+II+Cuiaba+MT"
-      target="_blank"
-      rel="noopener"
-      class="btn btn-blue">
-      Ver localização
-    </a>
-  </div>
-</section>
-
-<!-- SOBRE -->
-<section class="about" id="sobre">
-  <div class="section-title">
-    <h2>Sobre nossa empresa</h2>
-    <p>Conheça a Embalagem Certa</p>
-  </div>
-
-  <div class="about-content">
-    <h3>Matos Embalagens Comércio Ltda.</h3>
-
-    <p>
-      A Embalagem Certa é o nome fantasia da empresa
-      Matos Embalagens Comércio Ltda., registrada em
-      Cuiabá, no estado de Mato Grosso.
-    </p>
-
-    <p>
-      A empresa possui registro desde 20 de janeiro de 1986.
-      Consulte abaixo os dados cadastrais e os canais de contato.
-    </p>
-
-    <a href="#informacoes" class="btn">Ver dados da empresa</a>
-  </div>
-</section>
-
-<!-- PRODUTOS -->
-<section id="produtos">
-  <div class="section-title">
-    <h2>Produtos e atividades</h2>
-    <p>Conheça as categorias que poderão ser apresentadas no catálogo.</p>
-  </div>
-
-  <div class="cards">
-
-    <div class="card">
-      <div class="emoji">🍬</div>
-      <h3>Doces e guloseimas</h3>
-      <p>Categoria relacionada à atividade principal cadastrada.</p>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🍫</div>
-      <h3>Balas e chocolates</h3>
-      <p>Produtos para apresentação no catálogo comercial.</p>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎁</div>
-      <h3>Outros produtos</h3>
-      <p>Espaço para cadastrar outros itens comercializados.</p>
-    </div>
-
-  </div>
-
-  <p style="text-align:center;margin-top:20px;font-size:13px;color:#68788b">
-    As categorias são ilustrativas. Confirme com a empresa quais
-    produtos estão efetivamente disponíveis.
+  <p>
+    Nosso objetivo é oferecer soluções de divulgação,
+    comunicação comercial e marketing digital,
+    auxiliando empresas e profissionais a ampliar
+    sua presença no ambiente digital.
   </p>
 </section>
 
-<!-- INFORMAÇÕES -->
-<section class="info" id="informacoes">
-  <div class="section-title">
-    <h2>Informações empresariais</h2>
-    <p>Dados cadastrais da empresa</p>
-  </div>
+<section class="section">
+  <h2>Identificação empresarial</h2>
 
-  <div class="cards">
+  <div class="company-info">
 
-    <div class="card">
-      <div class="emoji">🏢</div>
-      <h3>Razão social</h3>
-      <p><strong>Matos Embalagens Comércio Ltda.</strong></p>
+    <div class="info">
+      <strong>CNPJ</strong>
+      01.888.718/0001-29
     </div>
 
-    <div class="card">
-      <div class="emoji">📄</div>
-      <h3>CNPJ</h3>
-      <p><strong>01.888.718/0001-29</strong></p>
+    <div class="info">
+      <strong>Razão social</strong>
+      [PREENCHER CONFORME RECEITA FEDERAL]
     </div>
 
-    <div class="card">
-      <div class="emoji">📅</div>
-      <h3>Fundação</h3>
-      <p><strong>20/01/1986</strong></p>
+    <div class="info">
+      <strong>Nome fantasia</strong>
+      [PREENCHER CONFORME CADASTRO]
     </div>
 
-    <div class="card">
-      <div class="emoji">📍</div>
-      <h3>Cidade</h3>
-      <p><strong>Cuiabá - MT</strong></p>
+    <div class="info">
+      <strong>Atividade</strong>
+      Marketing e Publicidade
     </div>
 
-    <div class="card">
-      <div class="emoji">📊</div>
-      <h3>Situação cadastral</h3>
-      <p><strong>Ativa (conforme consulta)</strong></p>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🛒</div>
-      <h3>Atividade principal</h3>
-      <p><strong>Comércio varejista de doces, balas, bombons e semelhantes.</strong></p>
+    <div class="info">
+      <strong>País</strong>
+      Brasil
     </div>
 
   </div>
 </section>
 
-<!-- LOCALIZAÇÃO -->
-<section class="location" id="localizacao">
+<section class="section">
+  <h2>Nossos serviços</h2>
 
-  <div class="section-title">
-    <h2>Onde estamos</h2>
-    <p>Encontre nosso endereço em Cuiabá - MT.</p>
-  </div>
+  <ul>
+    <li>Marketing digital;</li>
+    <li>Publicidade e divulgação comercial;</li>
+    <li>Planejamento de campanhas publicitárias;</li>
+    <li>Estratégias de comunicação digital;</li>
+    <li>Divulgação de produtos e serviços;</li>
+    <li>Estratégias de presença digital.</li>
+  </ul>
 
-  <div class="address">
-
-    <div class="emoji">📍</div>
-
-    <h3>Embalagem Certa</h3>
-
-    <p>
-      Avenida Brasil, nº 10, Qda 67<br>
-      Bairro CPA II<br>
-      Cuiabá - Mato Grosso<br>
-      CEP: 78055-428
-    </p>
-
-    <a
-      class="btn"
-      href="https://www.google.com/maps/search/?api=1&query=Avenida+Brasil+10+Qda+67+CPA+II+Cuiaba+MT+78055-428"
-      target="_blank"
-      rel="noopener">
-      Abrir Google Maps
-    </a>
-
-    <a
-      class="btn btn-blue"
-      href="https://www.waze.com/ul?q=Avenida%20Brasil%2010%20CPA%20II%20Cuiaba%20MT&navigate=yes"
-      target="_blank"
-      rel="noopener">
-      Abrir Waze
-    </a>
-
-    <iframe
-      title="Mapa da localização da Embalagem Certa"
-      loading="lazy"
-      src="https://maps.google.com/maps?q=Avenida%20Brasil%2010%20CPA%20II%20Cuiaba%20MT&t=&z=15&output=embed">
-    </iframe>
-
-    <p style="font-size:12px;color:#68788b;margin-top:12px">
-      Endereço baseado no cadastro público. Confirme a localização
-      antes de realizar uma visita.
-    </p>
-
-  </div>
+  <p>
+    Os serviços são oferecidos conforme as necessidades
+    comerciais de cada cliente e a capacidade operacional
+    da empresa.
+  </p>
 </section>
 
-<!-- CONTATO -->
-<section class="contact" id="contato">
+<section class="section">
+  <h2>Transparência e compromisso</h2>
 
-  <div class="section-title">
-    <h2>Entre em contato</h2>
-    <p>Estamos disponíveis através dos canais abaixo.</p>
-  </div>
+  <p>
+    Nossa empresa busca manter uma comunicação clara
+    e transparente com clientes, parceiros e visitantes.
+  </p>
 
-  <div class="contact-box">
+  <p>
+    Não nos apresentamos como representantes de
+    instituições públicas, bancos ou outras organizações
+    sem autorização formal.
+  </p>
 
-    <h3>Fale conosco</h3>
+  <p>
+    Nossos anúncios e materiais publicitários devem
+    identificar corretamente a empresa e corresponder
+    aos serviços efetivamente oferecidos.
+  </p>
+</section>
 
-    <p>Telefone cadastrado: (65) 3025-7115</p>
+<section class="section">
+  <h2>Privacidade e proteção de dados</h2>
 
-    <a href="tel:+556530257115" class="btn">
-      📞 Ligar agora
+  <p>
+    Respeitamos a privacidade dos visitantes e buscamos
+    tratar informações pessoais de acordo com a legislação
+    aplicável, incluindo a Lei Geral de Proteção de Dados
+    Pessoais (LGPD).
+  </p>
+
+  <p>
+    As informações eventualmente fornecidas pelos
+    usuários são utilizadas para as finalidades informadas
+    no momento da coleta.
+  </p>
+
+  <p>
+    Para conhecer os detalhes, consulte nossa
+    <a href="/politica-de-privacidade">
+      Política de Privacidade
+    </a>.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Termos de utilização</h2>
+
+  <p>
+    A utilização deste site deve respeitar as condições
+    legais e os direitos dos usuários.
+  </p>
+
+  <p>
+    Consulte nossos
+    <a href="/termos-de-uso">Termos de Uso</a>
+    para obter mais informações.
+  </p>
+</section>
+
+<section class="section contact">
+  <h2>Contato oficial</h2>
+
+  <p><strong>Empresa:</strong> [RAZÃO SOCIAL]</p>
+
+  <p><strong>CNPJ:</strong> 01.888.718/0001-29</p>
+
+  <p><strong>E-mail:</strong>
+    <a href="mailto:SEU_EMAIL">
+      [SEU E-MAIL COMERCIAL]
     </a>
+  </p>
 
-    <hr style="margin:25px 0;border:0;border-top:1px solid #ddd">
+  <p><strong>Telefone:</strong>
+    [SEU TELEFONE COMERCIAL]
+  </p>
 
-    <h3>Envie uma mensagem</h3>
-
-    <form id="contactForm">
-
-      <input
-        type="text"
-        id="nome"
-        placeholder="Seu nome"
-        required>
-
-      <input
-        type="email"
-        id="email"
-        placeholder="Seu e-mail"
-        required>
-
-      <input
-        type="tel"
-        id="telefone"
-        placeholder="Seu telefone">
-
-      <textarea
-        id="mensagem"
-        placeholder="Digite sua mensagem"
-        required></textarea>
-
-      <button class="btn" type="submit">
-        Enviar mensagem
-      </button>
-
-    </form>
-
-    <p style="font-size:12px;margin-top:12px">
-      O formulário precisa de configuração de um canal de
-      recebimento para enviar mensagens à empresa.
-    </p>
-
-  </div>
+  <p><strong>Endereço:</strong>
+    [ENDEREÇO COMERCIAL REAL]
+  </p>
 </section>
 
 </main>
 
-<!-- RODAPÉ -->
 <footer>
-
-  <h2>EMBALAGEM CERTA</h2>
-
-  <p>Matos Embalagens Comércio Ltda.</p>
-
-  <p>CNPJ: 01.888.718/0001-29</p>
-
-  <p>Cuiabá - Mato Grosso</p>
-
   <p>
-    <a href="#inicio">Início</a> |
-    <a href="#sobre">Empresa</a> |
-    <a href="#localizacao">Localização</a> |
-    <a href="#contato">Contato</a>
-  </p>
-
-  <p style="margin-top:20px;font-size:13px">
-    © <span id="ano"></span> Embalagem Certa.
+    © <span id="year"></span> [RAZÃO SOCIAL].
     Todos os direitos reservados.
   </p>
 
+  <p>CNPJ: 01.888.718/0001-29</p>
 </footer>
 
-<!-- BOTÃO FLUTUANTE -->
-<a
-  class="whatsapp-float"
-  href="https://wa.me/556530257115"
-  target="_blank"
-  rel="noopener"
-  aria-label="WhatsApp">
-  WhatsApp
-</a>
-
 <script>
-document.getElementById("ano").textContent =
+document.getElementById("year").textContent =
   new Date().getFullYear();
-
-// Formulário de contato
-document.getElementById("contactForm")
-.addEventListener("submit", function(event) {
-
-  event.preventDefault();
-
-  const nome = document.getElementById("nome").value;
-  const email = document.getElementById("email").value;
-  const telefone = document.getElementById("telefone").value;
-  const mensagem = document.getElementById("mensagem").value;
-
-  const texto =
-    "Olá! Meu nome é " + nome +
-    ". Meu e-mail: " + email +
-    ". Meu telefone: " + telefone +
-    ". Mensagem: " + mensagem;
-
-  // Configure aqui um número que tenha WhatsApp ativo.
-  const numeroWhatsApp = "556530257115";
-
-  const url = "https://wa.me/" + numeroWhatsApp +
-    "?text=" + encodeURIComponent(texto);
-
-  window.open(url, "_blank");
-
-});
 </script>
 
 </body>
